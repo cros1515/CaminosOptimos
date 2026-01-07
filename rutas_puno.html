@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0ce213372617c2c50f585cc778fe620f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0ce213372617c2c50f585cc778fe620f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0ce213372617c2c50f585cc778fe620f = L.map(
+                "map_0ce213372617c2c50f585cc778fe620f",
+                {
+                    center: [-15.867306, -70.002044],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c6b5273dc1b6d297bb4442e5df14d776 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c6b5273dc1b6d297bb4442e5df14d776.addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            var marker_22e6b1a65c9be48be1fd3e9adac821db = L.marker(
+                [-15.867306, -70.002044],
+                {
+}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            marker_22e6b1a65c9be48be1fd3e9adac821db.bindTooltip(
+                `<div>
+                     Origen
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_515d223596ca02ce1722e7f629266ad6 = L.marker(
+                [-15.874798, -69.980967],
+                {
+}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            marker_515d223596ca02ce1722e7f629266ad6.bindTooltip(
+                `<div>
+                     Destino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_22ef74a4353c79a7507e6541816c9dd5 = L.polyline(
+                [[-15.8674764, -70.0019932], [-15.8678693, -70.0020441], [-15.8680193, -70.0020269], [-15.868483, -70.001025], [-15.8685514, -70.0004657], [-15.8690536, -70.0005257], [-15.8692257, -69.9999036], [-15.8693086, -69.9993754], [-15.8693246, -69.9992501], [-15.8694383, -69.9981564], [-15.8705742, -69.9983064], [-15.8705855, -69.9981785], [-15.8706233, -69.9978624], [-15.8707412, -69.9969657], [-15.8707804, -69.9966057], [-15.8708183, -69.9962496], [-15.8709073, -69.9954147], [-15.8709557, -69.9950302], [-15.8713108, -69.9950661], [-15.8713461, -69.9947216], [-15.8713869, -69.9943661], [-15.8714683, -69.9936568], [-15.8715578, -69.9930186], [-15.8716476, -69.99232], [-15.8716655, -69.9923002], [-15.8716853, -69.9922783], [-15.8719725, -69.991974], [-15.8722448, -69.9916717], [-15.8725324, -69.9913243], [-15.8721374, -69.9903767], [-15.8723484, -69.9901468], [-15.8725259, -69.9899485], [-15.8727192, -69.9897627], [-15.872344, -69.9893952], [-15.8727372, -69.9887961], [-15.8733256, -69.9879718], [-15.8738341, -69.9873134], [-15.8727642, -69.9863726], [-15.8730388, -69.986037], [-15.8733145, -69.9856939], [-15.8735599, -69.9853886], [-15.873808, -69.9850774], [-15.8734767, -69.9847799], [-15.8733579, -69.9840963], [-15.8736172, -69.9837893], [-15.8738635, -69.983466], [-15.8741411, -69.9831127], [-15.8743709, -69.9828054], [-15.8739914, -69.9824867], [-15.8737526, -69.9822905], [-15.8743633, -69.9815159], [-15.8744279, -69.981435], [-15.8746705, -69.9811286]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            poly_line_22ef74a4353c79a7507e6541816c9dd5.bindTooltip(
+                `<div>
+                     Ruta normal
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_ff03383fc1f8f816e61ac2f6d34d77aa = L.polyline(
+                [[-15.8674764, -70.0019932], [-15.866765, -70.0024316], [-15.8663409, -70.0025332], [-15.8662931, -70.0025285], [-15.8660029, -70.0025198], [-15.8657901, -70.0025064], [-15.8652482, -70.0025198], [-15.8642627, -70.0013879], [-15.8638008, -70.0007442], [-15.8624902, -70.0004304], [-15.8631197, -69.9996552], [-15.8639686, -69.9979627], [-15.8642576, -69.9975764], [-15.8643511, -69.997548], [-15.8644848, -69.9973426], [-15.8644666, -69.9972161], [-15.8645615, -69.9967446], [-15.8645749, -69.9937275], [-15.8633906, -69.9855442], [-15.8664027, -69.9836842], [-15.8665651, -69.9837989], [-15.8673961, -69.9825615], [-15.8679335, -69.9823867], [-15.8690725, -69.9814448], [-15.8697306, -69.9815751], [-15.8700714, -69.9815218], [-15.8701103, -69.9818131], [-15.871359, -69.9821887], [-15.872256, -69.9810258], [-15.8727441, -69.9814243], [-15.8729446, -69.9811567], [-15.8732848, -69.9806978], [-15.8738114, -69.9810489], [-15.8743633, -69.9815159], [-15.8744279, -69.981435], [-15.8746705, -69.9811286]],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#3388ff", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 6}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            poly_line_ff03383fc1f8f816e61ac2f6d34d77aa.bindTooltip(
+                `<div>
+                     Ruta lluvia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_24db21f861007c13c1e26fd7a0eb0fea = L.circle(
+                [-15.8385, -70.017],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 500.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_24db21f861007c13c1e26fd7a0eb0fea.bindTooltip(
+                `<div>
+                     Zona riesgo (x5.0)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_e5b060e83297919bde0e74ddaf1d4e0d = L.circle(
+                [-15.835670061864004, -70.02142282788581],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 300.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_e5b060e83297919bde0e74ddaf1d4e0d.bindTooltip(
+                `<div>
+                     Zona riesgo (x10.6)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_5e2a59031f416ccdbd0f5ce34044abda = L.circle(
+                [-15.8462, -70.0188],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 350.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_5e2a59031f416ccdbd0f5ce34044abda.bindTooltip(
+                `<div>
+                     Zona riesgo (x6.5)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_29bc3ef0b8d599e77a531d0f5867cedf = L.circle(
+                [-15.854657, -70.00743],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 200.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_29bc3ef0b8d599e77a531d0f5867cedf.bindTooltip(
+                `<div>
+                     Zona riesgo (x4.2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_786df35035ed7cbb81762b74cf677b9e = L.circle(
+                [-15.851846, -70.013371],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 250.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_786df35035ed7cbb81762b74cf677b9e.bindTooltip(
+                `<div>
+                     Zona riesgo (x8.0)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_63794d929de527baf7472ec12bc64472 = L.circle(
+                [-15.841912, -70.025834],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 300.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_63794d929de527baf7472ec12bc64472.bindTooltip(
+                `<div>
+                     Zona riesgo (x5.8)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_5e8f15f50fe2baa1a40c3dfcc98d395c = L.circle(
+                [-15.8295, -70.019],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 280.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_5e8f15f50fe2baa1a40c3dfcc98d395c.bindTooltip(
+                `<div>
+                     Zona riesgo (x7.2)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_cddda4971147e8cd366b35597810490e = L.circle(
+                [-15.871652, -69.998126],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 450.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_cddda4971147e8cd366b35597810490e.bindTooltip(
+                `<div>
+                     Zona riesgo (x9.0)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_d68d88cb96cefc81ad6e4c313fc13501 = L.circle(
+                [-15.865841, -69.999512],
+                {"bubblingMouseEvents": true, "color": "#3388ff", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#3388ff", "fillOpacity": 0.15, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 250.0, "stroke": true, "weight": 3}
+            ).addTo(map_0ce213372617c2c50f585cc778fe620f);
+        
+    
+            circle_d68d88cb96cefc81ad6e4c313fc13501.bindTooltip(
+                `<div>
+                     Zona riesgo (x9.0)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
